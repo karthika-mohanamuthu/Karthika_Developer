@@ -152,3 +152,9 @@ a{color:inherit;text-decoration:none}
 .company-mark{height:30px;min-width:48px;padding:0 10px;display:inline-flex;align-items:center;justify-content:center;border-radius:6px;font:700 12px var(--display);letter-spacing:.5px;box-shadow:0 3px 10px #34304412}
 .tcs-mark{background:#eef3fb;color:#315a9b;border:1px solid #cbd8ee}
 .adm-mark{background:#f0f6ec;color:#477b35;border:1px solid #d0e1c7;font-family:Georgia,serif;font-size:14px;letter-spacing:1px}
+
+/* Actual TCS and ADM company logo images */
+.company-logos{display:flex;align-items:center;gap:14px;margin:0 0 16px;min-height:38px}
+.company-logo{display:block;width:auto;max-width:112px;height:34px;object-fit:contain;object-position:left center}
+.tcs-logo{max-width:118px}.adm-logo{max-width:94px}
+@media(max-width:650px){.company-logos{gap:12px}.company-logo{height:30px;max-width:100px}}
