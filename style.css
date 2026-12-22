@@ -168,3 +168,7 @@ a{color:inherit;text-decoration:none}
 .company-logo-divider{font:500 16px var(--display);color:#aaa3b6}
 .logo-fallback{font:700 18px var(--display);letter-spacing:1.2px;color:#514078}
 @media(max-width:650px){.company-logo-row{gap:8px}.company-logo-card{height:48px;min-width:112px;padding:8px 10px}.company-logo{height:26px;max-width:88px}.tcs-logo{max-width:86px}.adm-logo{max-width:78px}.company-logo-divider{font-size:14px}}
+
+/* Ensure failed logo images are actually hidden so the readable fallback appears */
+.company-logo[hidden],.logo-fallback[hidden]{display:none!important}
+.company-logo-card{overflow:hidden}
