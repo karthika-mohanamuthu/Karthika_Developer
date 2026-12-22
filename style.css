@@ -145,3 +145,10 @@ a{color:inherit;text-decoration:none}
 
 @media(max-width:900px){.project-shot{height:190px}}
 @media(max-width:650px){.project-shot{height:205px}}
+
+
+/* Compact employer logo marks */
+.company-marks{display:flex;align-items:center;gap:9px;margin:0 0 14px}
+.company-mark{height:30px;min-width:48px;padding:0 10px;display:inline-flex;align-items:center;justify-content:center;border-radius:6px;font:700 12px var(--display);letter-spacing:.5px;box-shadow:0 3px 10px #34304412}
+.tcs-mark{background:#eef3fb;color:#315a9b;border:1px solid #cbd8ee}
+.adm-mark{background:#f0f6ec;color:#477b35;border:1px solid #d0e1c7;font-family:Georgia,serif;font-size:14px;letter-spacing:1px}
