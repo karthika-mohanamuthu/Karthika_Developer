@@ -172,3 +172,10 @@ a{color:inherit;text-decoration:none}
 /* Ensure failed logo images are actually hidden so the readable fallback appears */
 .company-logo[hidden],.logo-fallback[hidden]{display:none!important}
 .company-logo-card{overflow:hidden}
+
+/* Small, tidy employer/client logos */
+.company-logo-row{display:flex;align-items:center;gap:10px;margin:0 0 14px}
+.company-logo-card{height:42px;min-width:100px;padding:7px 12px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid #e8e5ed;border-radius:7px}
+.company-logo{display:block;height:25px;width:auto;max-width:100px;object-fit:contain}
+.tcs-logo{max-width:104px}.adm-logo{max-width:82px}
+@media(max-width:650px){.company-logo-card{height:38px;min-width:88px;padding:6px 9px}.company-logo{height:22px;max-width:88px}}
